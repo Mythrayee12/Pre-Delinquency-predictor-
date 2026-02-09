@@ -44,23 +44,9 @@ The dataset used for this project is publicly available on Kaggle:
    - Predict loan delinquency for new applicants
    - Compare model performance
 
-## How to Run
-
-1. Clone the repository:
-
-```bash
-git clone https://github.com/Mythrayee12/Pre-Delinquency-predictor-.git
-cd Pre-Delinquency-predictor-
-Install required packages (Python 3.10+ recommended):
-
-pip install -r requirements.txt
-Open the notebook:
-
-jupyter notebook pre-delinquency.ipynb
-Run the cells to explore the analysis and predictions.
-
 Requirements
-Create a requirements.txt with the following packages:
+
+Create a requirements.txt file with the following packages:
 
 pandas
 numpy
@@ -69,11 +55,14 @@ xgboost
 matplotlib
 seaborn
 jupyter
+
 Notes
+
 This project is intended for educational purposes and demonstrates a basic machine learning workflow.
 
 You can extend the analysis with feature engineering, hyperparameter tuning, and model comparisons.
 
 Author
+
 Mythrayee
 GitHub: Mythrayee12
