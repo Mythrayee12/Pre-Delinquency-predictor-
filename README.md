@@ -44,7 +44,7 @@ The dataset used for this project is publicly available on Kaggle:
    - Predict loan delinquency for new applicants
    - Compare model performance
 
-Requirements
+##Requirements
 
 Create a requirements.txt file with the following packages:
 
@@ -56,13 +56,13 @@ matplotlib
 seaborn
 jupyter
 
-Notes
+##Notes
 
 This project is intended for educational purposes and demonstrates a basic machine learning workflow.
 
 You can extend the analysis with feature engineering, hyperparameter tuning, and model comparisons.
 
-Author
+##Author
 
 Mythrayee
 GitHub: Mythrayee12
